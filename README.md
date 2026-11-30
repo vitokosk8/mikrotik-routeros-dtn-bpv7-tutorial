@@ -16,7 +16,7 @@ which packages the [dtn7-rs](https://github.com/dtn7/dtn7-rs) daemon and its too
 | # | Chapter | Status |
 |---|---------|--------|
 | 1 | [RouterOS deployment](chapters/01-routeros-deployment/README.md) | Ready |
-| 2 | First bundle between two nodes | Planned |
+| 2 | [First bundle between two nodes](chapters/02-first-bundle/README.md) | Ready |
 | 3 | What DTN is and why it exists | Planned |
 | 4 | Structure of a BPv7 bundle (RFC 9171) | Planned |
 | 5 | Convergence layers: MTCP and TCP CL (RFC 9174) | Planned |

@@ -16,7 +16,7 @@ que empaqueta el daemon [dtn7-rs](https://github.com/dtn7/dtn7-rs) y sus herrami
 | # | Capítulo | Estado |
 |---|----------|--------|
 | 1 | [Despliegue en RouterOS](chapters/01-routeros-deployment/README.es.md) | Listo |
-| 2 | Primer bundle entre dos nodos | Previsto |
+| 2 | [Primer bundle entre dos nodos](chapters/02-first-bundle/README.es.md) | Listo |
 | 3 | Qué es DTN y por qué existe | Previsto |
 | 4 | Estructura de un bundle BPv7 (RFC 9171) | Previsto |
 | 5 | Capas de convergencia: MTCP y TCP CL (RFC 9174) | Previsto |
