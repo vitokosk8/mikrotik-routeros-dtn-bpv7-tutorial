@@ -19,7 +19,7 @@ which packages the [dtn7-rs](https://github.com/dtn7/dtn7-rs) daemon and its too
 | 2 | [First bundle between two nodes](chapters/02-first-bundle/README.md) | Ready |
 | 3 | [What DTN is and why it exists](chapters/03-why-dtn/README.md) | Ready |
 | 4 | [Structure of a BPv7 bundle (RFC 9171)](chapters/04-bundle-structure/README.md) | Ready |
-| 5 | Convergence layers: MTCP and TCP CL (RFC 9174) | Planned |
+| 5 | [Convergence layers: MTCP and TCP CL (RFC 9174)](chapters/05-convergence-layers/README.md) | Ready |
 | 6 | Routing and neighbour discovery | Planned |
 | 7 | Packet captures and analysis | Planned |
 
