@@ -1,0 +1,31 @@
+# MikroTik RouterOS DTN / BPv7 Tutorial
+
+[Leer en español](README.es.md)
+
+A step-by-step tutorial to learn **Delay-Tolerant Networking** and the **Bundle Protocol version 7**
+([RFC 9171](https://www.rfc-editor.org/rfc/rfc9171)), deploying every node as a container on MikroTik RouterOS.
+
+The first chapter builds the environment. The following chapters explain the protocol, with packet captures
+and links to the RFCs and drafts that define it.
+
+The container image used throughout is [dtn7-rs-alpine](https://github.com/vitokosk8/dtn7-rs-alpine),
+which packages the [dtn7-rs](https://github.com/dtn7/dtn7-rs) daemon and its tools.
+
+## Chapters
+
+| # | Chapter | Status |
+|---|---------|--------|
+| 1 | [RouterOS deployment](chapters/01-routeros-deployment/README.md) | Ready |
+| 2 | First bundle between two nodes | Planned |
+| 3 | What DTN is and why it exists | Planned |
+| 4 | Structure of a BPv7 bundle (RFC 9171) | Planned |
+| 5 | Convergence layers: MTCP and TCP CL (RFC 9174) | Planned |
+| 6 | Routing and neighbour discovery | Planned |
+| 7 | Packet captures and analysis | Planned |
+
+## Requirements
+
+- Hardware used in this tutorial: [MikroTik hAP ax³ (C53UiG+5HPaxD2HPaxD)](https://mikrotik.com/product/hap_ax3),
+  with a 64 GB USB flash drive as external storage.
+- A MikroTik device with the `container` package installed. Check the CPU architecture with `/system resource print`.
+- RouterOS 7.x with container mode enabled (requires physical access, see chapter 1).
