@@ -24,7 +24,7 @@ nombre que muestra `/disk print` si es distinto:
 
 ```
 /tool sniffer set file-name=usb2/mtcp-node1.pcap file-limit=10000KiB
-/tool sniffer start interface=veth-dtn-node1 filter-port=16162
+/tool sniffer start interface=veth-dtn-node1 port=16162
 ```
 
 Ejecuta el intercambio del capítulo 2: recibe en `node2` y envía desde `node1`. Después para el sniffer:
@@ -90,7 +90,7 @@ inicialización de sesión documentadas, así que puedes comparar su formato en 
 
 | Síntoma | Causa probable |
 |---------|----------------|
-| El archivo de captura está vacío | El filtro no coincide. Revisa `filter-port` y la interfaz. |
+| El archivo de captura está vacío | El filtro no coincide. Revisa `port` y la interfaz. |
 | El archivo se corta | Se alcanzó `file-limit`. Súbelo y vuelve a capturar. |
 | Wireshark no muestra el flujo TCP | El archivo no se cerró bien. Para el sniffer antes de copiarlo. |
 | Los bytes del bundle no coinciden | Comprueba que el intercambio fue el mismo mensaje y que leíste el flujo correcto. |
