@@ -24,7 +24,7 @@ by `/disk print` if it differs:
 
 ```
 /tool sniffer set file-name=usb2/mtcp-node1.pcap file-limit=10000KiB
-/tool sniffer start interface=veth-dtn-node1 filter-port=16162
+/tool sniffer start interface=veth-dtn-node1 port=16162
 ```
 
 Run the exchange from chapter 2: receive on `node2` and send from `node1`. Then stop the sniffer:
@@ -91,7 +91,7 @@ adapter.
 
 | Symptom | Likely cause |
 |---------|--------------|
-| The capture file is empty | The filter does not match. Check `filter-port` and the interface. |
+| The capture file is empty | The filter does not match. Check `port` and the interface. |
 | The file is cut short | `file-limit` was reached. Raise it and capture again. |
 | Wireshark shows no TCP stream | The file was not closed correctly. Stop the sniffer before copying. |
 | The bundle bytes do not match | Check that the exchange used the same message, and that you read the right stream. |
