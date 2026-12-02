@@ -74,8 +74,8 @@ otro nodo como peer estático.
 
 ```
 /container
-set [find name=dtn-node-1] cmd="-n node1 -r epidemic -C mtcp:port=16162:bind=0.0.0.0 -e incoming -s mtcp://172.16.76.101:16162/node2"
-set [find name=dtn-node-2] cmd="-n node2 -r epidemic -C mtcp:port=16162:bind=0.0.0.0 -e incoming -s mtcp://172.16.76.102:16162/node1"
+set [find name=dtn-node-1] cmd="-n node1 -r epidemic -C mtcp:port=16162:bind=0.0.0.0 -e incoming -s mtcp://172.16.76.102:16162/node2"
+set [find name=dtn-node-2] cmd="-n node2 -r epidemic -C mtcp:port=16162:bind=0.0.0.0 -e incoming -s mtcp://172.16.76.101:16162/node1"
 ```
 
 Arranca los dos contenedores:
