@@ -3,7 +3,7 @@
 [Read in English](README.md)
 
 Tutorial paso a paso para aprender **Delay-Tolerant Networking** y el **Bundle Protocol versión 7**
-([RFC 9171](https://www.rfc-editor.org/rfc/rfc9171)), desplegando cada nodo como contenedor en MikroTik RouterOS.
+([RFC 9171](https://www.rfc-editor.org/rfc/rfc9171)), desplegando cada nodo como contenedor en MikroTik RouterOS v7.
 
 El primer capítulo prepara el entorno. Los siguientes explican el protocolo, con capturas de tráfico y
 enlaces a los RFC y borradores que lo definen.
